@@ -1,0 +1,16 @@
+{
+  "id": "app.omnitv.reviewdemo",
+  "version": "1.0.0",
+  "name": "OmniTV Review Demo",
+  "description": "Two Blender Foundation open movies (Creative Commons Attribution 3.0): Sintel and Big Buck Bunny, each as a direct file, a torrent and (Big Buck Bunny) an HLS stream.",
+  "resources": [
+    "stream"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": []
+}

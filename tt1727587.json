@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "Review Demo",
+      "description": "Sintel · Direct file · MP4 · English\nBlender Foundation, CC BY 3.0 (archive.org)",
+      "url": "https://archive.org/download/Sintel/sintel-2048-stereo.mp4",
+      "behaviorHints": {
+        "filename": "sintel-2048-stereo.mp4"
+      }
+    },
+    {
+      "name": "Review Demo",
+      "description": "Sintel · Torrent · MP4 · English\nBlender Foundation, CC BY 3.0 (WebTorrent's sample torrent)",
+      "infoHash": "08ada5a7a6183aae1e09d831df6748d566095a10",
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce",
+        "tracker:udp://explodie.org:6969/announce",
+        "tracker:udp://tracker.torrent.eu.org:451/announce",
+        "tracker:udp://open.demonii.com:1337/announce"
+      ],
+      "behaviorHints": {
+        "filename": "Sintel.mp4"
+      }
+    }
+  ]
+}

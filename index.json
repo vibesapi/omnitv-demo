@@ -1,0 +1,20 @@
+{
+  "protocol": 1,
+  "name": "OmniTV Review Demo",
+  "sources": [
+    {
+      "id": "opendemo",
+      "name": "Open Movies Demo",
+      "version": "1.0.0",
+      "description": "Web players for Sintel and Big Buck Bunny (Blender Foundation, CC BY 3.0).",
+      "site": "https://vibesapi.github.io/omnitv-demo/",
+      "kinds": [
+        "movie"
+      ],
+      "requires": [],
+      "url": "opendemo.js",
+      "sha256": "fa35eee7ff62b8b14a0edc8a0a98288b4cb54059db2d20f7be6d9b9af21e9035",
+      "bytes": 1402
+    }
+  ]
+}
